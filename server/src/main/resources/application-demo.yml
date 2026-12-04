@@ -1,0 +1,13 @@
+# "demo" profile: runs without MySQL (in-memory H2) and loads sample doctors/patient.
+# Start with:  mvnw spring-boot:run -Dspring-boot.run.profiles=demo
+spring:
+  datasource:
+    url: jdbc:h2:mem:doctor_pointera;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  h2:
+    console:
+      enabled: false

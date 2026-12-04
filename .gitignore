@@ -1,0 +1,13 @@
+# build output
+server/target/
+client/dist/
+client/node_modules/
+# IDE
+.idea/
+.vscode/
+*.iml
+# logs & secrets
+*.log
+.env
+# Vercel
+.vercel

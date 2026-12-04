@@ -1,0 +1,5 @@
+server/target
+server/.env
+client/node_modules
+client/dist
+*.log

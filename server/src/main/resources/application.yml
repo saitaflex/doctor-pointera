@@ -1,0 +1,61 @@
+# Doctor Pointera - server configuration.
+# Every secret / environment-specific value comes from an environment variable.
+spring:
+  application:
+    name: doctor-pointera
+  config:
+    # Local secrets (AI_API_KEY, JWT_SECRET, ...) can live in server/.env, which is git-ignored.
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/doctor_pointera?createDatabaseIfNotExist=true&serverTimezone=UTC}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: false
+    show-sql: false
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+  jackson:
+    default-property-inclusion: non_null
+    deserialization:
+      fail-on-unknown-properties: true   # reject unexpected fields (mass-assignment protection)
+
+server:
+  port: ${PORT:8081}
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+  servlet:
+    session:
+      tracking-modes: []
+  tomcat:
+    max-http-form-post-size: 64KB
+    max-swallow-size: 1MB
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:}            # >= 32 chars; random per start if empty (dev only)
+    expiration: ${JWT_EXPIRATION:2h}
+    issuer: doctor-pointera
+  cookie:
+    name: dp_token
+    secure: ${COOKIE_SECURE:false}    # set true when served over HTTPS
+    same-site: Strict
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:3000}
+  ai:
+    api-key: ${AI_API_KEY:}           # empty = assistant disabled
+    base-url: ${AI_BASE_URL:https://generativelanguage.googleapis.com/v1beta/openai}
+    model: ${AI_MODEL:gemini-3.1-flash-lite}
+    fallback-model: ${AI_FALLBACK_MODEL:gemini-3.5-flash-lite}
+    timeout: 8s
+    max-requests: 20                  # per user ...
+    window: 10m                       # ... per 10 minutes
+  login:
+    max-attempts: 5
+    lock-duration: 15m
+
+logging:
+  level:
+    org.hibernate.SQL: warn
