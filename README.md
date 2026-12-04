@@ -1,5 +1,10 @@
 # Doctor Pointera
 
+<img src="client/public/logo.png" alt="Doctor Pointera logo" width="120" />
+
+**Live demo: https://doctor-pointera.vercel.app**: on the login page, click *Log in as patient* or
+*Log in as doctor*. Demo data resets when the server goes idle.
+
 Online booking of doctor appointments. Patients search doctors by specialty and city, see each doctor's
 **real free time slots** and book one; doctors publish their weekly hours and confirm, complete or decline
 visits.
@@ -113,6 +118,16 @@ The database `doctor_pointera` and its tables are created automatically.
 | `AI_API_KEY` | empty (assistant off) | Gemini (or any OpenAI-compatible) API key |
 | `AI_MODEL` / `AI_FALLBACK_MODEL` | `gemini-3.1-flash-lite` / `gemini-3.5-flash-lite` | Models used |
 | `AI_BASE_URL` | Gemini OpenAI-compatible endpoint | Switch to Groq/OpenAI by changing it |
+
+### Deployment (Vercel)
+
+One Vercel project runs both tiers with [Vercel Services](https://vercel.com/docs/services) (Beta), configured in `vercel.json`:
+the `client` is built as a Vite static site and the `server` is built from `server/Dockerfile` as a container.
+`/api/*` goes to the Spring Boot container, everything else to the React app, so the browser sees one origin and
+the SameSite=Strict cookie works unchanged.
+
+Production environment variables: `SPRING_PROFILES_ACTIVE=demo`, `JWT_SECRET`, `COOKIE_SECURE=true`, `PORT=8080`,
+`CORS_ORIGINS=https://doctor-pointera.vercel.app`, `SERVER_FORWARD_HEADERS_STRATEGY=framework`, `AI_API_KEY`.
 
 ### Tests
 

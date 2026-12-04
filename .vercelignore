@@ -3,3 +3,5 @@ server/.env
 client/node_modules
 client/dist
 *.log
+.env.local
+.vercel

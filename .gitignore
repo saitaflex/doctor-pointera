@@ -11,3 +11,6 @@ client/node_modules/
 .env
 # Vercel
 .vercel
+
+.vercel
+.env*
