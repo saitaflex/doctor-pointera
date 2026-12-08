@@ -1,0 +1,6374 @@
+{
+ "_type": "Project",
+ "_id": "DP00001",
+ "name": "Doctor Pointera",
+ "ownedElements": [
+  {
+   "_type": "UMLModel",
+   "_id": "DP00002",
+   "_parent": {
+    "$ref": "DP00001"
+   },
+   "name": "Doctor Pointera",
+   "ownedElements": [
+    {
+     "_type": "UMLPackage",
+     "_id": "DP00003",
+     "_parent": {
+      "$ref": "DP00002"
+     },
+     "name": "Use Case Model",
+     "ownedElements": [
+      {
+       "_type": "UMLActor",
+       "_id": "DP00004",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Visitor",
+       "ownedElements": [
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00041",
+         "_parent": {
+          "$ref": "DP00004"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00042",
+          "_parent": {
+           "$ref": "DP00041"
+          },
+          "reference": {
+           "$ref": "DP00004"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00043",
+          "_parent": {
+           "$ref": "DP00041"
+          },
+          "reference": {
+           "$ref": "DP00009"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00045",
+         "_parent": {
+          "$ref": "DP00004"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00046",
+          "_parent": {
+           "$ref": "DP00045"
+          },
+          "reference": {
+           "$ref": "DP00004"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00047",
+          "_parent": {
+           "$ref": "DP00045"
+          },
+          "reference": {
+           "$ref": "DP00010"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00049",
+         "_parent": {
+          "$ref": "DP00004"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00050",
+          "_parent": {
+           "$ref": "DP00049"
+          },
+          "reference": {
+           "$ref": "DP00004"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00051",
+          "_parent": {
+           "$ref": "DP00049"
+          },
+          "reference": {
+           "$ref": "DP00011"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "_type": "UMLActor",
+       "_id": "DP00005",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Patient",
+       "ownedElements": [
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00053",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00054",
+          "_parent": {
+           "$ref": "DP00053"
+          },
+          "reference": {
+           "$ref": "DP00005"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00055",
+          "_parent": {
+           "$ref": "DP00053"
+          },
+          "reference": {
+           "$ref": "DP00012"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00057",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00058",
+          "_parent": {
+           "$ref": "DP00057"
+          },
+          "reference": {
+           "$ref": "DP00005"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00059",
+          "_parent": {
+           "$ref": "DP00057"
+          },
+          "reference": {
+           "$ref": "DP00013"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00061",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00062",
+          "_parent": {
+           "$ref": "DP00061"
+          },
+          "reference": {
+           "$ref": "DP00005"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00063",
+          "_parent": {
+           "$ref": "DP00061"
+          },
+          "reference": {
+           "$ref": "DP00014"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00065",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00066",
+          "_parent": {
+           "$ref": "DP00065"
+          },
+          "reference": {
+           "$ref": "DP00005"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00067",
+          "_parent": {
+           "$ref": "DP00065"
+          },
+          "reference": {
+           "$ref": "DP00015"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00069",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00070",
+          "_parent": {
+           "$ref": "DP00069"
+          },
+          "reference": {
+           "$ref": "DP00005"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00071",
+          "_parent": {
+           "$ref": "DP00069"
+          },
+          "reference": {
+           "$ref": "DP00016"
+          }
+         }
+        },
+        {
+         "_type": "UMLGeneralization",
+         "_id": "DP00097",
+         "_parent": {
+          "$ref": "DP00005"
+         },
+         "source": {
+          "$ref": "DP00005"
+         },
+         "target": {
+          "$ref": "DP00004"
+         }
+        }
+       ]
+      },
+      {
+       "_type": "UMLActor",
+       "_id": "DP00006",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Doctor",
+       "ownedElements": [
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00073",
+         "_parent": {
+          "$ref": "DP00006"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00074",
+          "_parent": {
+           "$ref": "DP00073"
+          },
+          "reference": {
+           "$ref": "DP00006"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00075",
+          "_parent": {
+           "$ref": "DP00073"
+          },
+          "reference": {
+           "$ref": "DP00017"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00077",
+         "_parent": {
+          "$ref": "DP00006"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00078",
+          "_parent": {
+           "$ref": "DP00077"
+          },
+          "reference": {
+           "$ref": "DP00006"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00079",
+          "_parent": {
+           "$ref": "DP00077"
+          },
+          "reference": {
+           "$ref": "DP00018"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00081",
+         "_parent": {
+          "$ref": "DP00006"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00082",
+          "_parent": {
+           "$ref": "DP00081"
+          },
+          "reference": {
+           "$ref": "DP00006"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00083",
+          "_parent": {
+           "$ref": "DP00081"
+          },
+          "reference": {
+           "$ref": "DP00019"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00085",
+         "_parent": {
+          "$ref": "DP00006"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00086",
+          "_parent": {
+           "$ref": "DP00085"
+          },
+          "reference": {
+           "$ref": "DP00006"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00087",
+          "_parent": {
+           "$ref": "DP00085"
+          },
+          "reference": {
+           "$ref": "DP00020"
+          }
+         }
+        },
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00089",
+         "_parent": {
+          "$ref": "DP00006"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00090",
+          "_parent": {
+           "$ref": "DP00089"
+          },
+          "reference": {
+           "$ref": "DP00006"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00091",
+          "_parent": {
+           "$ref": "DP00089"
+          },
+          "reference": {
+           "$ref": "DP00021"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "_type": "UMLActor",
+       "_id": "DP00007",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Gemini API",
+       "ownedElements": [
+        {
+         "_type": "UMLAssociation",
+         "_id": "DP00093",
+         "_parent": {
+          "$ref": "DP00007"
+         },
+         "end1": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00094",
+          "_parent": {
+           "$ref": "DP00093"
+          },
+          "reference": {
+           "$ref": "DP00007"
+          }
+         },
+         "end2": {
+          "_type": "UMLAssociationEnd",
+          "_id": "DP00095",
+          "_parent": {
+           "$ref": "DP00093"
+          },
+          "reference": {
+           "$ref": "DP00013"
+          }
+         }
+        }
+       ],
+       "stereotype": "system"
+      },
+      {
+       "_type": "UMLUseCaseSubject",
+       "_id": "DP00008",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Doctor Pointera",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00009",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Search doctors by specialty / city",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00010",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Register / log in / log out",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00011",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "View a doctor's free slots",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00012",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Book an appointment",
+       "ownedElements": [
+        {
+         "_type": "UMLInclude",
+         "_id": "DP00099",
+         "_parent": {
+          "$ref": "DP00012"
+         },
+         "source": {
+          "$ref": "DP00012"
+         },
+         "target": {
+          "$ref": "DP00011"
+         }
+        }
+       ]
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00013",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Book by describing the need in natural language",
+       "ownedElements": [
+        {
+         "_type": "UMLInclude",
+         "_id": "DP00101",
+         "_parent": {
+          "$ref": "DP00013"
+         },
+         "source": {
+          "$ref": "DP00013"
+         },
+         "target": {
+          "$ref": "DP00012"
+         }
+        }
+       ]
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00014",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "View my appointments",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00015",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Cancel my appointment",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00016",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Read the doctor's visit notes",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00017",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Set up profile",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00018",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Define weekly hours",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00019",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "View daily schedule",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00020",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Confirm / decline a request",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCase",
+       "_id": "DP00021",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "Mark visit done + write notes",
+       "ownedElements": []
+      },
+      {
+       "_type": "UMLUseCaseDiagram",
+       "_id": "DP00022",
+       "_parent": {
+        "$ref": "DP00003"
+       },
+       "name": "01 Use case diagram",
+       "ownedViews": [
+        {
+         "_type": "UMLUseCaseSubjectView",
+         "_id": "DP00023",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00008"
+         },
+         "left": 200,
+         "top": 20,
+         "width": 860,
+         "height": 880
+        },
+        {
+         "_type": "UMLActorView",
+         "_id": "DP00024",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00004"
+         },
+         "left": 60,
+         "top": 90,
+         "width": 60,
+         "height": 90,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLActorView",
+         "_id": "DP00025",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00005"
+         },
+         "left": 60,
+         "top": 480,
+         "width": 60,
+         "height": 90,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLActorView",
+         "_id": "DP00026",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00006"
+         },
+         "left": 1130,
+         "top": 190,
+         "width": 60,
+         "height": 90,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLActorView",
+         "_id": "DP00027",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00007"
+         },
+         "left": 1130,
+         "top": 420,
+         "width": 80,
+         "height": 90,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00028",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00009"
+         },
+         "left": 240,
+         "top": 50,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00029",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00010"
+         },
+         "left": 240,
+         "top": 130,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00030",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00011"
+         },
+         "left": 240,
+         "top": 210,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00031",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00012"
+         },
+         "left": 240,
+         "top": 300,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00032",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00013"
+         },
+         "left": 240,
+         "top": 420,
+         "width": 340,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00033",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00014"
+         },
+         "left": 240,
+         "top": 560,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00034",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00015"
+         },
+         "left": 240,
+         "top": 640,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00035",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00016"
+         },
+         "left": 240,
+         "top": 720,
+         "width": 280,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00036",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00017"
+         },
+         "left": 700,
+         "top": 60,
+         "width": 320,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00037",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00018"
+         },
+         "left": 700,
+         "top": 145,
+         "width": 320,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00038",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00019"
+         },
+         "left": 700,
+         "top": 230,
+         "width": 320,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00039",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00020"
+         },
+         "left": 700,
+         "top": 315,
+         "width": 320,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLUseCaseView",
+         "_id": "DP00040",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00021"
+         },
+         "left": 700,
+         "top": 400,
+         "width": 320,
+         "height": 55,
+         "suppressAttributes": true,
+         "suppressOperations": true
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00044",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00041"
+         },
+         "tail": {
+          "$ref": "DP00024"
+         },
+         "head": {
+          "$ref": "DP00028"
+         },
+         "lineStyle": 1,
+         "points": "90:135;380:78"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00048",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00045"
+         },
+         "tail": {
+          "$ref": "DP00024"
+         },
+         "head": {
+          "$ref": "DP00029"
+         },
+         "lineStyle": 1,
+         "points": "90:135;380:158"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00052",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00049"
+         },
+         "tail": {
+          "$ref": "DP00024"
+         },
+         "head": {
+          "$ref": "DP00030"
+         },
+         "lineStyle": 1,
+         "points": "90:135;380:238"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00056",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00053"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00031"
+         },
+         "lineStyle": 1,
+         "points": "90:525;380:328"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00060",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00057"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00032"
+         },
+         "lineStyle": 1,
+         "points": "90:525;410:448"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00064",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00061"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00033"
+         },
+         "lineStyle": 1,
+         "points": "90:525;380:588"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00068",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00065"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00034"
+         },
+         "lineStyle": 1,
+         "points": "90:525;380:668"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00072",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00069"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00035"
+         },
+         "lineStyle": 1,
+         "points": "90:525;380:748"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00076",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00073"
+         },
+         "tail": {
+          "$ref": "DP00026"
+         },
+         "head": {
+          "$ref": "DP00036"
+         },
+         "lineStyle": 1,
+         "points": "1160:235;860:88"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00080",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00077"
+         },
+         "tail": {
+          "$ref": "DP00026"
+         },
+         "head": {
+          "$ref": "DP00037"
+         },
+         "lineStyle": 1,
+         "points": "1160:235;860:172"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00084",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00081"
+         },
+         "tail": {
+          "$ref": "DP00026"
+         },
+         "head": {
+          "$ref": "DP00038"
+         },
+         "lineStyle": 1,
+         "points": "1160:235;860:258"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00088",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00085"
+         },
+         "tail": {
+          "$ref": "DP00026"
+         },
+         "head": {
+          "$ref": "DP00039"
+         },
+         "lineStyle": 1,
+         "points": "1160:235;860:342"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00092",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00089"
+         },
+         "tail": {
+          "$ref": "DP00026"
+         },
+         "head": {
+          "$ref": "DP00040"
+         },
+         "lineStyle": 1,
+         "points": "1160:235;860:428"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00096",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00093"
+         },
+         "tail": {
+          "$ref": "DP00027"
+         },
+         "head": {
+          "$ref": "DP00032"
+         },
+         "lineStyle": 1,
+         "points": "1170:465;410:448"
+        },
+        {
+         "_type": "UMLGeneralizationView",
+         "_id": "DP00098",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00097"
+         },
+         "tail": {
+          "$ref": "DP00025"
+         },
+         "head": {
+          "$ref": "DP00024"
+         },
+         "lineStyle": 1,
+         "points": "90:525;90:135"
+        },
+        {
+         "_type": "UMLIncludeView",
+         "_id": "DP00100",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00099"
+         },
+         "tail": {
+          "$ref": "DP00031"
+         },
+         "head": {
+          "$ref": "DP00030"
+         },
+         "lineStyle": 1,
+         "points": "380:328;380:238"
+        },
+        {
+         "_type": "UMLIncludeView",
+         "_id": "DP00102",
+         "_parent": {
+          "$ref": "DP00022"
+         },
+         "model": {
+          "$ref": "DP00101"
+         },
+         "tail": {
+          "$ref": "DP00032"
+         },
+         "head": {
+          "$ref": "DP00031"
+         },
+         "lineStyle": 1,
+         "points": "410:448;380:328"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "UMLPackage",
+     "_id": "DP00103",
+     "_parent": {
+      "$ref": "DP00002"
+     },
+     "name": "Domain Model",
+     "ownedElements": [
+      {
+       "_type": "UMLClass",
+       "_id": "DP00104",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "User",
+       "ownedElements": [],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00105",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "id",
+         "type": "Long",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00106",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "email",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00107",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "passwordHash",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00108",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "fullName",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00109",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "phone",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00110",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "role",
+         "type": "Role",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00111",
+         "_parent": {
+          "$ref": "DP00104"
+         },
+         "name": "createdAt",
+         "type": "Instant",
+         "visibility": "private"
+        }
+       ],
+       "operations": []
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00112",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "DoctorProfile",
+       "ownedElements": [],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00113",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "id",
+         "type": "Long",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00114",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "specialization",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00115",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "clinicAddress",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00116",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "city",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00117",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "consultationFee",
+         "type": "BigDecimal",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00118",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "bio",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00119",
+         "_parent": {
+          "$ref": "DP00112"
+         },
+         "name": "slotDurationMinutes",
+         "type": "Integer",
+         "visibility": "private"
+        }
+       ],
+       "operations": []
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00120",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "DoctorAvailability",
+       "ownedElements": [],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00121",
+         "_parent": {
+          "$ref": "DP00120"
+         },
+         "name": "id",
+         "type": "Long",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00122",
+         "_parent": {
+          "$ref": "DP00120"
+         },
+         "name": "dayOfWeek",
+         "type": "DayOfWeek",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00123",
+         "_parent": {
+          "$ref": "DP00120"
+         },
+         "name": "startTime",
+         "type": "LocalTime",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00124",
+         "_parent": {
+          "$ref": "DP00120"
+         },
+         "name": "endTime",
+         "type": "LocalTime",
+         "visibility": "private"
+        }
+       ],
+       "operations": []
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00125",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "Appointment",
+       "ownedElements": [],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00126",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "id",
+         "type": "Long",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00127",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "appointmentDate",
+         "type": "LocalDate",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00128",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "startTime",
+         "type": "LocalTime",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00129",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "endTime",
+         "type": "LocalTime",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00130",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "status",
+         "type": "AppointmentStatus",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00131",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "reasonForVisit",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00132",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "doctorNotes",
+         "type": "String",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00133",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "version",
+         "type": "Long",
+         "visibility": "private"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00134",
+         "_parent": {
+          "$ref": "DP00125"
+         },
+         "name": "createdAt",
+         "type": "Instant",
+         "visibility": "private"
+        }
+       ],
+       "operations": []
+      },
+      {
+       "_type": "UMLEnumeration",
+       "_id": "DP00135",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "Role",
+       "ownedElements": [],
+       "literals": [
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00136",
+         "_parent": {
+          "$ref": "DP00135"
+         },
+         "name": "PATIENT"
+        },
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00137",
+         "_parent": {
+          "$ref": "DP00135"
+         },
+         "name": "DOCTOR"
+        }
+       ],
+       "operations": []
+      },
+      {
+       "_type": "UMLEnumeration",
+       "_id": "DP00138",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "AppointmentStatus",
+       "ownedElements": [],
+       "literals": [
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00139",
+         "_parent": {
+          "$ref": "DP00138"
+         },
+         "name": "PENDING"
+        },
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00140",
+         "_parent": {
+          "$ref": "DP00138"
+         },
+         "name": "CONFIRMED"
+        },
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00141",
+         "_parent": {
+          "$ref": "DP00138"
+         },
+         "name": "COMPLETED"
+        },
+        {
+         "_type": "UMLEnumerationLiteral",
+         "_id": "DP00142",
+         "_parent": {
+          "$ref": "DP00138"
+         },
+         "name": "CANCELLED"
+        }
+       ],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00143",
+         "_parent": {
+          "$ref": "DP00138"
+         },
+         "name": "canMoveTo",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00144",
+           "_parent": {
+            "$ref": "DP00143"
+           },
+           "name": "next",
+           "type": "AppointmentStatus"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00145",
+           "_parent": {
+            "$ref": "DP00143"
+           },
+           "type": "boolean",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClassDiagram",
+       "_id": "DP00146",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "02 Class diagram (domain model)",
+       "ownedViews": [
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00147",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00104"
+         },
+         "left": 40,
+         "top": 40,
+         "width": 240,
+         "height": 150
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00148",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00112"
+         },
+         "left": 520,
+         "top": 40,
+         "width": 270,
+         "height": 150
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00149",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00120"
+         },
+         "left": 1000,
+         "top": 40,
+         "width": 240,
+         "height": 100
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00150",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00125"
+         },
+         "left": 520,
+         "top": 330,
+         "width": 270,
+         "height": 190
+        },
+        {
+         "_type": "UMLEnumerationView",
+         "_id": "DP00151",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00135"
+         },
+         "left": 40,
+         "top": 330,
+         "width": 160,
+         "height": 80
+        },
+        {
+         "_type": "UMLEnumerationView",
+         "_id": "DP00152",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00138"
+         },
+         "left": 1000,
+         "top": 330,
+         "width": 290,
+         "height": 120
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00156",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00153"
+         },
+         "tail": {
+          "$ref": "DP00147"
+         },
+         "head": {
+          "$ref": "DP00148"
+         },
+         "lineStyle": 1,
+         "points": "160:115;655:115"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00160",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00157"
+         },
+         "tail": {
+          "$ref": "DP00148"
+         },
+         "head": {
+          "$ref": "DP00149"
+         },
+         "lineStyle": 1,
+         "points": "655:115;1120:90"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00164",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00161"
+         },
+         "tail": {
+          "$ref": "DP00147"
+         },
+         "head": {
+          "$ref": "DP00150"
+         },
+         "lineStyle": 1,
+         "points": "160:115;655:425"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00168",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00165"
+         },
+         "tail": {
+          "$ref": "DP00148"
+         },
+         "head": {
+          "$ref": "DP00150"
+         },
+         "lineStyle": 1,
+         "points": "655:115;655:425"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00172",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00169"
+         },
+         "tail": {
+          "$ref": "DP00147"
+         },
+         "head": {
+          "$ref": "DP00151"
+         },
+         "lineStyle": 1,
+         "points": "160:115;120:370"
+        },
+        {
+         "_type": "UMLAssociationView",
+         "_id": "DP00176",
+         "_parent": {
+          "$ref": "DP00146"
+         },
+         "model": {
+          "$ref": "DP00173"
+         },
+         "tail": {
+          "$ref": "DP00150"
+         },
+         "head": {
+          "$ref": "DP00152"
+         },
+         "lineStyle": 1,
+         "points": "655:425;1145:390"
+        }
+       ]
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00153",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "has",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00154",
+        "_parent": {
+         "$ref": "DP00153"
+        },
+        "reference": {
+         "$ref": "DP00104"
+        },
+        "multiplicity": "1"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00155",
+        "_parent": {
+         "$ref": "DP00153"
+        },
+        "reference": {
+         "$ref": "DP00112"
+        },
+        "multiplicity": "0..1"
+       }
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00157",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "works during",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00158",
+        "_parent": {
+         "$ref": "DP00157"
+        },
+        "reference": {
+         "$ref": "DP00112"
+        },
+        "multiplicity": "1"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00159",
+        "_parent": {
+         "$ref": "DP00157"
+        },
+        "reference": {
+         "$ref": "DP00120"
+        },
+        "multiplicity": "*"
+       }
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00161",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "books (as patient)",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00162",
+        "_parent": {
+         "$ref": "DP00161"
+        },
+        "reference": {
+         "$ref": "DP00104"
+        },
+        "multiplicity": "1"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00163",
+        "_parent": {
+         "$ref": "DP00161"
+        },
+        "reference": {
+         "$ref": "DP00125"
+        },
+        "multiplicity": "*"
+       }
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00165",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "receives",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00166",
+        "_parent": {
+         "$ref": "DP00165"
+        },
+        "reference": {
+         "$ref": "DP00112"
+        },
+        "multiplicity": "1"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00167",
+        "_parent": {
+         "$ref": "DP00165"
+        },
+        "reference": {
+         "$ref": "DP00125"
+        },
+        "multiplicity": "*"
+       }
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00169",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00170",
+        "_parent": {
+         "$ref": "DP00169"
+        },
+        "reference": {
+         "$ref": "DP00104"
+        },
+        "navigable": "nonnavigable"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00171",
+        "_parent": {
+         "$ref": "DP00169"
+        },
+        "reference": {
+         "$ref": "DP00135"
+        },
+        "multiplicity": "1",
+        "navigable": "navigable"
+       }
+      },
+      {
+       "_type": "UMLAssociation",
+       "_id": "DP00173",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00174",
+        "_parent": {
+         "$ref": "DP00173"
+        },
+        "reference": {
+         "$ref": "DP00125"
+        },
+        "navigable": "nonnavigable"
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00175",
+        "_parent": {
+         "$ref": "DP00173"
+        },
+        "reference": {
+         "$ref": "DP00138"
+        },
+        "multiplicity": "1",
+        "navigable": "navigable"
+       }
+      },
+      {
+       "_type": "UMLStateMachine",
+       "_id": "DP00452",
+       "_parent": {
+        "$ref": "DP00103"
+       },
+       "name": "Appointment lifecycle",
+       "ownedElements": [
+        {
+         "_type": "UMLStatechartDiagram",
+         "_id": "DP00460",
+         "_parent": {
+          "$ref": "DP00452"
+         },
+         "name": "07 State machine diagram - Appointment",
+         "ownedViews": [
+          {
+           "_type": "UMLPseudostateView",
+           "_id": "DP00461",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00454"
+           },
+           "left": 40,
+           "top": 175,
+           "width": 20,
+           "height": 20
+          },
+          {
+           "_type": "UMLStateView",
+           "_id": "DP00462",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00455"
+           },
+           "left": 200,
+           "top": 155,
+           "width": 150,
+           "height": 60
+          },
+          {
+           "_type": "UMLStateView",
+           "_id": "DP00463",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00456"
+           },
+           "left": 560,
+           "top": 155,
+           "width": 150,
+           "height": 60
+          },
+          {
+           "_type": "UMLStateView",
+           "_id": "DP00464",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00457"
+           },
+           "left": 920,
+           "top": 155,
+           "width": 150,
+           "height": 60
+          },
+          {
+           "_type": "UMLStateView",
+           "_id": "DP00465",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00458"
+           },
+           "left": 560,
+           "top": 400,
+           "width": 150,
+           "height": 60
+          },
+          {
+           "_type": "UMLFinalStateView",
+           "_id": "DP00466",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00459"
+           },
+           "left": 1180,
+           "top": 418,
+           "width": 26,
+           "height": 26
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00468",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00467"
+           },
+           "tail": {
+            "$ref": "DP00461"
+           },
+           "head": {
+            "$ref": "DP00462"
+           },
+           "lineStyle": 1,
+           "points": "50:185;275:185"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00470",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00469"
+           },
+           "tail": {
+            "$ref": "DP00462"
+           },
+           "head": {
+            "$ref": "DP00463"
+           },
+           "lineStyle": 1,
+           "points": "275:185;635:185"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00472",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00471"
+           },
+           "tail": {
+            "$ref": "DP00462"
+           },
+           "head": {
+            "$ref": "DP00465"
+           },
+           "lineStyle": 1,
+           "points": "275:185;635:430"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00474",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00473"
+           },
+           "tail": {
+            "$ref": "DP00463"
+           },
+           "head": {
+            "$ref": "DP00464"
+           },
+           "lineStyle": 1,
+           "points": "635:185;995:185"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00476",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00475"
+           },
+           "tail": {
+            "$ref": "DP00463"
+           },
+           "head": {
+            "$ref": "DP00465"
+           },
+           "lineStyle": 1,
+           "points": "635:185;635:430"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00478",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00477"
+           },
+           "tail": {
+            "$ref": "DP00464"
+           },
+           "head": {
+            "$ref": "DP00466"
+           },
+           "lineStyle": 1,
+           "points": "995:185;1193:431"
+          },
+          {
+           "_type": "UMLTransitionView",
+           "_id": "DP00480",
+           "_parent": {
+            "$ref": "DP00460"
+           },
+           "model": {
+            "$ref": "DP00479"
+           },
+           "tail": {
+            "$ref": "DP00465"
+           },
+           "head": {
+            "$ref": "DP00466"
+           },
+           "lineStyle": 1,
+           "points": "635:430;1193:431"
+          }
+         ]
+        }
+       ],
+       "regions": [
+        {
+         "_type": "UMLRegion",
+         "_id": "DP00453",
+         "_parent": {
+          "$ref": "DP00452"
+         },
+         "vertices": [
+          {
+           "_type": "UMLPseudostate",
+           "_id": "DP00454",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "kind": "initial"
+          },
+          {
+           "_type": "UMLState",
+           "_id": "DP00455",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "name": "PENDING"
+          },
+          {
+           "_type": "UMLState",
+           "_id": "DP00456",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "name": "CONFIRMED"
+          },
+          {
+           "_type": "UMLState",
+           "_id": "DP00457",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "name": "COMPLETED"
+          },
+          {
+           "_type": "UMLState",
+           "_id": "DP00458",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "name": "CANCELLED"
+          },
+          {
+           "_type": "UMLFinalState",
+           "_id": "DP00459",
+           "_parent": {
+            "$ref": "DP00453"
+           }
+          }
+         ],
+         "transitions": [
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00467",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00454"
+           },
+           "target": {
+            "$ref": "DP00455"
+           },
+           "kind": "external",
+           "name": "patient books a free slot"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00469",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00455"
+           },
+           "target": {
+            "$ref": "DP00456"
+           },
+           "kind": "external",
+           "name": "doctor confirms"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00471",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00455"
+           },
+           "target": {
+            "$ref": "DP00458"
+           },
+           "kind": "external",
+           "name": "patient cancels / doctor declines"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00473",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00456"
+           },
+           "target": {
+            "$ref": "DP00457"
+           },
+           "kind": "external",
+           "name": "doctor marks done [after start time]"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00475",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00456"
+           },
+           "target": {
+            "$ref": "DP00458"
+           },
+           "kind": "external",
+           "name": "patient or doctor cancels"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00477",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00457"
+           },
+           "target": {
+            "$ref": "DP00459"
+           },
+           "kind": "external"
+          },
+          {
+           "_type": "UMLTransition",
+           "_id": "DP00479",
+           "_parent": {
+            "$ref": "DP00453"
+           },
+           "source": {
+            "$ref": "DP00458"
+           },
+           "target": {
+            "$ref": "DP00459"
+           },
+           "kind": "external"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "UMLPackage",
+     "_id": "DP00177",
+     "_parent": {
+      "$ref": "DP00002"
+     },
+     "name": "Server integration",
+     "ownedElements": [
+      {
+       "_type": "UMLClass",
+       "_id": "DP00178",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "AppointmentController",
+       "ownedElements": [],
+       "stereotype": "RestController",
+       "attributes": [],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00179",
+         "_parent": {
+          "$ref": "DP00178"
+         },
+         "name": "book",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00180",
+           "_parent": {
+            "$ref": "DP00179"
+           },
+           "name": "me",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00181",
+           "_parent": {
+            "$ref": "DP00179"
+           },
+           "name": "request",
+           "type": "AppointmentRequest"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00182",
+           "_parent": {
+            "$ref": "DP00179"
+           },
+           "type": "AppointmentResponse",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00183",
+         "_parent": {
+          "$ref": "DP00178"
+         },
+         "name": "mine",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00184",
+           "_parent": {
+            "$ref": "DP00183"
+           },
+           "name": "me",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00185",
+           "_parent": {
+            "$ref": "DP00183"
+           },
+           "type": "List<AppointmentResponse>",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00186",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "AssistantController",
+       "ownedElements": [],
+       "stereotype": "RestController",
+       "attributes": [],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00187",
+         "_parent": {
+          "$ref": "DP00186"
+         },
+         "name": "status",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00188",
+           "_parent": {
+            "$ref": "DP00187"
+           },
+           "type": "Map<String, Boolean>",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00189",
+         "_parent": {
+          "$ref": "DP00186"
+         },
+         "name": "booking",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00190",
+           "_parent": {
+            "$ref": "DP00189"
+           },
+           "name": "me",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00191",
+           "_parent": {
+            "$ref": "DP00189"
+           },
+           "name": "request",
+           "type": "AssistantRequest"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00192",
+           "_parent": {
+            "$ref": "DP00189"
+           },
+           "type": "AssistantResponse",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00193",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "AppointmentService",
+       "ownedElements": [],
+       "stereotype": "Service",
+       "attributes": [],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00194",
+         "_parent": {
+          "$ref": "DP00193"
+         },
+         "name": "availableSlots",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00195",
+           "_parent": {
+            "$ref": "DP00194"
+           },
+           "name": "doctorId",
+           "type": "Long"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00196",
+           "_parent": {
+            "$ref": "DP00194"
+           },
+           "name": "date",
+           "type": "LocalDate"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00197",
+           "_parent": {
+            "$ref": "DP00194"
+           },
+           "type": "List<LocalTime>",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00198",
+         "_parent": {
+          "$ref": "DP00193"
+         },
+         "name": "book",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00199",
+           "_parent": {
+            "$ref": "DP00198"
+           },
+           "name": "actor",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00200",
+           "_parent": {
+            "$ref": "DP00198"
+           },
+           "name": "req",
+           "type": "AppointmentRequest"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00201",
+           "_parent": {
+            "$ref": "DP00198"
+           },
+           "type": "AppointmentResponse",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00202",
+         "_parent": {
+          "$ref": "DP00193"
+         },
+         "name": "updateStatus",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00203",
+           "_parent": {
+            "$ref": "DP00202"
+           },
+           "name": "actor",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00204",
+           "_parent": {
+            "$ref": "DP00202"
+           },
+           "name": "id",
+           "type": "Long"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00205",
+           "_parent": {
+            "$ref": "DP00202"
+           },
+           "name": "next",
+           "type": "AppointmentStatus"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00206",
+           "_parent": {
+            "$ref": "DP00202"
+           },
+           "name": "notes",
+           "type": "String"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00207",
+           "_parent": {
+            "$ref": "DP00202"
+           },
+           "type": "AppointmentResponse",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00208",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "BookingAssistantService",
+       "ownedElements": [],
+       "stereotype": "Service",
+       "attributes": [],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00209",
+         "_parent": {
+          "$ref": "DP00208"
+         },
+         "name": "isEnabled",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00210",
+           "_parent": {
+            "$ref": "DP00209"
+           },
+           "type": "boolean",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00211",
+         "_parent": {
+          "$ref": "DP00208"
+         },
+         "name": "handle",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00212",
+           "_parent": {
+            "$ref": "DP00211"
+           },
+           "name": "user",
+           "type": "AuthUser"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00213",
+           "_parent": {
+            "$ref": "DP00211"
+           },
+           "name": "request",
+           "type": "AssistantRequest"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00214",
+           "_parent": {
+            "$ref": "DP00211"
+           },
+           "type": "AssistantResponse",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLInterface",
+       "_id": "DP00215",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "ChatProvider",
+       "ownedElements": [],
+       "stereotype": "adapter",
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00216",
+         "_parent": {
+          "$ref": "DP00215"
+         },
+         "name": "name",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00217",
+           "_parent": {
+            "$ref": "DP00216"
+           },
+           "type": "String",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00218",
+         "_parent": {
+          "$ref": "DP00215"
+         },
+         "name": "isConfigured",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00219",
+           "_parent": {
+            "$ref": "DP00218"
+           },
+           "type": "boolean",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00220",
+         "_parent": {
+          "$ref": "DP00215"
+         },
+         "name": "chat",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00221",
+           "_parent": {
+            "$ref": "DP00220"
+           },
+           "name": "messages",
+           "type": "List<Message>"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00222",
+           "_parent": {
+            "$ref": "DP00220"
+           },
+           "name": "json",
+           "type": "boolean"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00223",
+           "_parent": {
+            "$ref": "DP00220"
+           },
+           "name": "maxTokens",
+           "type": "int"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00224",
+           "_parent": {
+            "$ref": "DP00220"
+           },
+           "type": "String",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClass",
+       "_id": "DP00225",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "OpenAiCompatibleChatProvider",
+       "ownedElements": [
+        {
+         "_type": "UMLInterfaceRealization",
+         "_id": "DP00257",
+         "_parent": {
+          "$ref": "DP00225"
+         },
+         "source": {
+          "$ref": "DP00225"
+         },
+         "target": {
+          "$ref": "DP00215"
+         }
+        }
+       ],
+       "stereotype": "connector",
+       "attributes": [],
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00226",
+         "_parent": {
+          "$ref": "DP00225"
+         },
+         "name": "chat",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00227",
+           "_parent": {
+            "$ref": "DP00226"
+           },
+           "name": "messages",
+           "type": "List<Message>"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00228",
+           "_parent": {
+            "$ref": "DP00226"
+           },
+           "name": "json",
+           "type": "boolean"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00229",
+           "_parent": {
+            "$ref": "DP00226"
+           },
+           "name": "maxTokens",
+           "type": "int"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00230",
+           "_parent": {
+            "$ref": "DP00226"
+           },
+           "type": "String",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLInterface",
+       "_id": "DP00231",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "AppointmentRepository",
+       "ownedElements": [],
+       "stereotype": "JPA repository",
+       "operations": [
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00232",
+         "_parent": {
+          "$ref": "DP00231"
+         },
+         "name": "findForDoctorOnDate",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00233",
+           "_parent": {
+            "$ref": "DP00232"
+           },
+           "name": "doctorId",
+           "type": "Long"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00234",
+           "_parent": {
+            "$ref": "DP00232"
+           },
+           "name": "date",
+           "type": "LocalDate"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00235",
+           "_parent": {
+            "$ref": "DP00232"
+           },
+           "type": "List<Appointment>",
+           "direction": "return"
+          }
+         ]
+        },
+        {
+         "_type": "UMLOperation",
+         "_id": "DP00236",
+         "_parent": {
+          "$ref": "DP00231"
+         },
+         "name": "findForPatient",
+         "visibility": "public",
+         "parameters": [
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00237",
+           "_parent": {
+            "$ref": "DP00236"
+           },
+           "name": "patientId",
+           "type": "Long"
+          },
+          {
+           "_type": "UMLParameter",
+           "_id": "DP00238",
+           "_parent": {
+            "$ref": "DP00236"
+           },
+           "type": "List<Appointment>",
+           "direction": "return"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "_type": "UMLClassDiagram",
+       "_id": "DP00239",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "name": "03 Class diagram - server integration (adapter and connectors)",
+       "ownedViews": [
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00240",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00178"
+         },
+         "left": 40,
+         "top": 40,
+         "width": 470,
+         "height": 80
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00241",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00186"
+         },
+         "left": 640,
+         "top": 40,
+         "width": 500,
+         "height": 80
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00242",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00193"
+         },
+         "left": 20,
+         "top": 240,
+         "width": 560,
+         "height": 100
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00243",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00208"
+         },
+         "left": 660,
+         "top": 240,
+         "width": 460,
+         "height": 80
+        },
+        {
+         "_type": "UMLInterfaceView",
+         "_id": "DP00244",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00215"
+         },
+         "left": 660,
+         "top": 430,
+         "width": 460,
+         "height": 100,
+         "stereotypeDisplay": "label"
+        },
+        {
+         "_type": "UMLClassView",
+         "_id": "DP00245",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00225"
+         },
+         "left": 660,
+         "top": 640,
+         "width": 460,
+         "height": 80
+        },
+        {
+         "_type": "UMLInterfaceView",
+         "_id": "DP00246",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00231"
+         },
+         "left": 20,
+         "top": 430,
+         "width": 560,
+         "height": 90,
+         "stereotypeDisplay": "label"
+        },
+        {
+         "_type": "UMLDependencyView",
+         "_id": "DP00248",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00247"
+         },
+         "tail": {
+          "$ref": "DP00240"
+         },
+         "head": {
+          "$ref": "DP00242"
+         },
+         "lineStyle": 1,
+         "points": "275:80;300:290"
+        },
+        {
+         "_type": "UMLDependencyView",
+         "_id": "DP00250",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00249"
+         },
+         "tail": {
+          "$ref": "DP00241"
+         },
+         "head": {
+          "$ref": "DP00243"
+         },
+         "lineStyle": 1,
+         "points": "890:80;890:280"
+        },
+        {
+         "_type": "UMLDependencyView",
+         "_id": "DP00252",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00251"
+         },
+         "tail": {
+          "$ref": "DP00243"
+         },
+         "head": {
+          "$ref": "DP00242"
+         },
+         "lineStyle": 1,
+         "points": "890:280;300:290"
+        },
+        {
+         "_type": "UMLDependencyView",
+         "_id": "DP00254",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00253"
+         },
+         "tail": {
+          "$ref": "DP00243"
+         },
+         "head": {
+          "$ref": "DP00244"
+         },
+         "lineStyle": 1,
+         "points": "890:280;890:480"
+        },
+        {
+         "_type": "UMLDependencyView",
+         "_id": "DP00256",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00255"
+         },
+         "tail": {
+          "$ref": "DP00242"
+         },
+         "head": {
+          "$ref": "DP00246"
+         },
+         "lineStyle": 1,
+         "points": "300:290;300:475"
+        },
+        {
+         "_type": "UMLInterfaceRealizationView",
+         "_id": "DP00258",
+         "_parent": {
+          "$ref": "DP00239"
+         },
+         "model": {
+          "$ref": "DP00257"
+         },
+         "tail": {
+          "$ref": "DP00245"
+         },
+         "head": {
+          "$ref": "DP00244"
+         },
+         "lineStyle": 1,
+         "points": "890:680;890:480"
+        }
+       ]
+      },
+      {
+       "_type": "UMLDependency",
+       "_id": "DP00247",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "source": {
+        "$ref": "DP00178"
+       },
+       "target": {
+        "$ref": "DP00193"
+       },
+       "stereotype": "use"
+      },
+      {
+       "_type": "UMLDependency",
+       "_id": "DP00249",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "source": {
+        "$ref": "DP00186"
+       },
+       "target": {
+        "$ref": "DP00208"
+       },
+       "stereotype": "use"
+      },
+      {
+       "_type": "UMLDependency",
+       "_id": "DP00251",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "source": {
+        "$ref": "DP00208"
+       },
+       "target": {
+        "$ref": "DP00193"
+       },
+       "stereotype": "use"
+      },
+      {
+       "_type": "UMLDependency",
+       "_id": "DP00253",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "source": {
+        "$ref": "DP00208"
+       },
+       "target": {
+        "$ref": "DP00215"
+       },
+       "stereotype": "use"
+      },
+      {
+       "_type": "UMLDependency",
+       "_id": "DP00255",
+       "_parent": {
+        "$ref": "DP00177"
+       },
+       "source": {
+        "$ref": "DP00193"
+       },
+       "target": {
+        "$ref": "DP00231"
+       },
+       "stereotype": "use"
+      }
+     ]
+    },
+    {
+     "_type": "UMLPackage",
+     "_id": "DP00259",
+     "_parent": {
+      "$ref": "DP00002"
+     },
+     "name": "Interactions",
+     "ownedElements": [
+      {
+       "_type": "UMLCollaboration",
+       "_id": "DP00260",
+       "_parent": {
+        "$ref": "DP00259"
+       },
+       "name": "04 Sequence diagram - Book an appointment",
+       "ownedElements": [
+        {
+         "_type": "UMLInteraction",
+         "_id": "DP00261",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "04 Sequence diagram - Book an appointment",
+         "ownedElements": [
+          {
+           "_type": "UMLSequenceDiagram",
+           "_id": "DP00262",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "04 Sequence diagram - Book an appointment",
+           "ownedViews": [
+            {
+             "_type": "UMLFrameView",
+             "_id": "DP00263",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00262"
+             },
+             "left": 5,
+             "top": 5,
+             "width": 1240,
+             "height": 930
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00266",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00265"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00267",
+               "_parent": {
+                "$ref": "DP00266"
+               },
+               "model": {
+                "$ref": "DP00265"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00268",
+               "_parent": {
+                "$ref": "DP00266"
+               },
+               "model": {
+                "$ref": "DP00265"
+               }
+              }
+             ],
+             "left": 25,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "icon",
+             "nameCompartment": {
+              "$ref": "DP00267"
+             },
+             "linePart": {
+              "$ref": "DP00268"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00271",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00270"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00272",
+               "_parent": {
+                "$ref": "DP00271"
+               },
+               "model": {
+                "$ref": "DP00270"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00273",
+               "_parent": {
+                "$ref": "DP00271"
+               },
+               "model": {
+                "$ref": "DP00270"
+               }
+              }
+             ],
+             "left": 225,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00272"
+             },
+             "linePart": {
+              "$ref": "DP00273"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00276",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00275"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00277",
+               "_parent": {
+                "$ref": "DP00276"
+               },
+               "model": {
+                "$ref": "DP00275"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00278",
+               "_parent": {
+                "$ref": "DP00276"
+               },
+               "model": {
+                "$ref": "DP00275"
+               }
+              }
+             ],
+             "left": 425,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00277"
+             },
+             "linePart": {
+              "$ref": "DP00278"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00281",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00280"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00282",
+               "_parent": {
+                "$ref": "DP00281"
+               },
+               "model": {
+                "$ref": "DP00280"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00283",
+               "_parent": {
+                "$ref": "DP00281"
+               },
+               "model": {
+                "$ref": "DP00280"
+               }
+              }
+             ],
+             "left": 625,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00282"
+             },
+             "linePart": {
+              "$ref": "DP00283"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00286",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00285"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00287",
+               "_parent": {
+                "$ref": "DP00286"
+               },
+               "model": {
+                "$ref": "DP00285"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00288",
+               "_parent": {
+                "$ref": "DP00286"
+               },
+               "model": {
+                "$ref": "DP00285"
+               }
+              }
+             ],
+             "left": 825,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00287"
+             },
+             "linePart": {
+              "$ref": "DP00288"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00291",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00290"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00292",
+               "_parent": {
+                "$ref": "DP00291"
+               },
+               "model": {
+                "$ref": "DP00290"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00293",
+               "_parent": {
+                "$ref": "DP00291"
+               },
+               "model": {
+                "$ref": "DP00290"
+               }
+              }
+             ],
+             "left": 1025,
+             "top": 40,
+             "width": 160,
+             "height": 890,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00292"
+             },
+             "linePart": {
+              "$ref": "DP00293"
+             }
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00295",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00294"
+             },
+             "tail": {
+              "$ref": "DP00268"
+             },
+             "head": {
+              "$ref": "DP00273"
+             },
+             "points": "105:120;305:120"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00297",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00296"
+             },
+             "tail": {
+              "$ref": "DP00273"
+             },
+             "head": {
+              "$ref": "DP00278"
+             },
+             "points": "305:166;505:166"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00299",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00298"
+             },
+             "tail": {
+              "$ref": "DP00278"
+             },
+             "head": {
+              "$ref": "DP00288"
+             },
+             "points": "505:212;905:212"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00301",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00300"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00293"
+             },
+             "points": "905:258;1105:258"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00303",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00302"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00273"
+             },
+             "points": "905:304;305:304"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00305",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00304"
+             },
+             "tail": {
+              "$ref": "DP00268"
+             },
+             "head": {
+              "$ref": "DP00273"
+             },
+             "points": "105:350;305:350"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00307",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00306"
+             },
+             "tail": {
+              "$ref": "DP00273"
+             },
+             "head": {
+              "$ref": "DP00283"
+             },
+             "points": "305:396;705:396"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00309",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00308"
+             },
+             "tail": {
+              "$ref": "DP00283"
+             },
+             "head": {
+              "$ref": "DP00288"
+             },
+             "points": "705:442;905:442"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00311",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00310"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00293"
+             },
+             "points": "905:488;1105:488"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00313",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00312"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00288"
+             },
+             "points": "905:534;945:534;945:552;905:552"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00315",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00314"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00293"
+             },
+             "points": "905:624;1105:624"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00317",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00316"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00273"
+             },
+             "points": "905:670;305:670"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00319",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00318"
+             },
+             "tail": {
+              "$ref": "DP00288"
+             },
+             "head": {
+              "$ref": "DP00273"
+             },
+             "points": "905:756;305:756"
+            },
+            {
+             "_type": "UMLCombinedFragmentView",
+             "_id": "DP00323",
+             "_parent": {
+              "$ref": "DP00262"
+             },
+             "model": {
+              "$ref": "DP00320"
+             },
+             "subViews": [
+              {
+               "_type": "UMLInteractionOperandCompartmentView",
+               "_id": "DP00324",
+               "_parent": {
+                "$ref": "DP00323"
+               },
+               "model": {
+                "$ref": "DP00320"
+               },
+               "subViews": [
+                {
+                 "_type": "UMLInteractionOperandView",
+                 "_id": "DP00325",
+                 "_parent": {
+                  "$ref": "DP00324"
+                 },
+                 "model": {
+                  "$ref": "DP00321"
+                 },
+                 "subViews": [
+                  {
+                   "_type": "LabelView",
+                   "_id": "DP00326",
+                   "_parent": {
+                    "$ref": "DP00325"
+                   },
+                   "font": "Arial;13;0",
+                   "left": 30,
+                   "top": 632,
+                   "height": 13,
+                   "text": "[slot free]",
+                   "horizontalAlignment": 2
+                  }
+                 ],
+                 "left": 20,
+                 "top": 624,
+                 "width": 1200,
+                 "height": 92,
+                 "guardLabel": {
+                  "$ref": "DP00326"
+                 }
+                },
+                {
+                 "_type": "UMLInteractionOperandView",
+                 "_id": "DP00327",
+                 "_parent": {
+                  "$ref": "DP00324"
+                 },
+                 "model": {
+                  "$ref": "DP00322"
+                 },
+                 "subViews": [
+                  {
+                   "_type": "LabelView",
+                   "_id": "DP00328",
+                   "_parent": {
+                    "$ref": "DP00327"
+                   },
+                   "font": "Arial;13;0",
+                   "left": 30,
+                   "top": 724,
+                   "height": 13,
+                   "text": "[slot taken meanwhile]",
+                   "horizontalAlignment": 2
+                  }
+                 ],
+                 "left": 20,
+                 "top": 716,
+                 "width": 1200,
+                 "height": 86,
+                 "guardLabel": {
+                  "$ref": "DP00328"
+                 }
+                }
+               ],
+               "left": 20,
+               "top": 624,
+               "width": 1200,
+               "height": 178
+              }
+             ],
+             "left": 20,
+             "top": 599,
+             "width": 1200,
+             "height": 203,
+             "operandCompartment": {
+              "$ref": "DP00324"
+             }
+            }
+           ]
+          }
+         ],
+         "messages": [
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00294",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "choose doctor and day",
+           "source": {
+            "$ref": "DP00265"
+           },
+           "target": {
+            "$ref": "DP00270"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00296",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "GET /api/doctors/{id}/slots?date=",
+           "source": {
+            "$ref": "DP00270"
+           },
+           "target": {
+            "$ref": "DP00275"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00298",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "availableSlots(id, date)",
+           "source": {
+            "$ref": "DP00275"
+           },
+           "target": {
+            "$ref": "DP00285"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00300",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "weekly hours + active appointments",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00290"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00302",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "free slots [09:00, 09:30, ...]",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00270"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00304",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "pick 09:30 and confirm",
+           "source": {
+            "$ref": "DP00265"
+           },
+           "target": {
+            "$ref": "DP00270"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00306",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "POST /api/appointments",
+           "source": {
+            "$ref": "DP00270"
+           },
+           "target": {
+            "$ref": "DP00280"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00308",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "book(patient, request)",
+           "source": {
+            "$ref": "DP00280"
+           },
+           "target": {
+            "$ref": "DP00285"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00310",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "SELECT doctor FOR UPDATE (row lock)",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00290"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00312",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "slot still free? within 90 days?",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00285"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00314",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "INSERT appointment (PENDING)",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00290"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00316",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "201 Created {appointment}",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00270"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00318",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "409 Conflict: slot no longer available",
+           "source": {
+            "$ref": "DP00285"
+           },
+           "target": {
+            "$ref": "DP00270"
+           },
+           "messageSort": "reply"
+          }
+         ],
+         "participants": [
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00265",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "",
+           "represent": {
+            "$ref": "DP00264"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00270",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "React client",
+           "represent": {
+            "$ref": "DP00269"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00275",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "DoctorController",
+           "represent": {
+            "$ref": "DP00274"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00280",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "AppointmentController",
+           "represent": {
+            "$ref": "DP00279"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00285",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "AppointmentService",
+           "represent": {
+            "$ref": "DP00284"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00290",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "name": "MySQL",
+           "represent": {
+            "$ref": "DP00289"
+           },
+           "isMultiInstance": false
+          }
+         ],
+         "fragments": [
+          {
+           "_type": "UMLCombinedFragment",
+           "_id": "DP00320",
+           "_parent": {
+            "$ref": "DP00261"
+           },
+           "interactionOperator": "alt",
+           "operands": [
+            {
+             "_type": "UMLInteractionOperand",
+             "_id": "DP00321",
+             "_parent": {
+              "$ref": "DP00320"
+             },
+             "guard": "slot free"
+            },
+            {
+             "_type": "UMLInteractionOperand",
+             "_id": "DP00322",
+             "_parent": {
+              "$ref": "DP00320"
+             },
+             "guard": "slot taken meanwhile"
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00264",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "",
+         "type": {
+          "$ref": "DP00005"
+         }
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00269",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "React client"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00274",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "DoctorController"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00279",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "AppointmentController"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00284",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "AppointmentService"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00289",
+         "_parent": {
+          "$ref": "DP00260"
+         },
+         "name": "MySQL"
+        }
+       ]
+      },
+      {
+       "_type": "UMLCollaboration",
+       "_id": "DP00329",
+       "_parent": {
+        "$ref": "DP00259"
+       },
+       "name": "05 Sequence diagram - Log in",
+       "ownedElements": [
+        {
+         "_type": "UMLInteraction",
+         "_id": "DP00330",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "05 Sequence diagram - Log in",
+         "ownedElements": [
+          {
+           "_type": "UMLSequenceDiagram",
+           "_id": "DP00331",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "05 Sequence diagram - Log in",
+           "ownedViews": [
+            {
+             "_type": "UMLFrameView",
+             "_id": "DP00332",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00331"
+             },
+             "left": 5,
+             "top": 5,
+             "width": 1240,
+             "height": 780
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00335",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00334"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00336",
+               "_parent": {
+                "$ref": "DP00335"
+               },
+               "model": {
+                "$ref": "DP00334"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00337",
+               "_parent": {
+                "$ref": "DP00335"
+               },
+               "model": {
+                "$ref": "DP00334"
+               }
+              }
+             ],
+             "left": 25,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "icon",
+             "nameCompartment": {
+              "$ref": "DP00336"
+             },
+             "linePart": {
+              "$ref": "DP00337"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00340",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00339"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00341",
+               "_parent": {
+                "$ref": "DP00340"
+               },
+               "model": {
+                "$ref": "DP00339"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00342",
+               "_parent": {
+                "$ref": "DP00340"
+               },
+               "model": {
+                "$ref": "DP00339"
+               }
+              }
+             ],
+             "left": 225,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00341"
+             },
+             "linePart": {
+              "$ref": "DP00342"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00345",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00344"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00346",
+               "_parent": {
+                "$ref": "DP00345"
+               },
+               "model": {
+                "$ref": "DP00344"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00347",
+               "_parent": {
+                "$ref": "DP00345"
+               },
+               "model": {
+                "$ref": "DP00344"
+               }
+              }
+             ],
+             "left": 425,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00346"
+             },
+             "linePart": {
+              "$ref": "DP00347"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00350",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00349"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00351",
+               "_parent": {
+                "$ref": "DP00350"
+               },
+               "model": {
+                "$ref": "DP00349"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00352",
+               "_parent": {
+                "$ref": "DP00350"
+               },
+               "model": {
+                "$ref": "DP00349"
+               }
+              }
+             ],
+             "left": 625,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00351"
+             },
+             "linePart": {
+              "$ref": "DP00352"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00355",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00354"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00356",
+               "_parent": {
+                "$ref": "DP00355"
+               },
+               "model": {
+                "$ref": "DP00354"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00357",
+               "_parent": {
+                "$ref": "DP00355"
+               },
+               "model": {
+                "$ref": "DP00354"
+               }
+              }
+             ],
+             "left": 825,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00356"
+             },
+             "linePart": {
+              "$ref": "DP00357"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00360",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00359"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00361",
+               "_parent": {
+                "$ref": "DP00360"
+               },
+               "model": {
+                "$ref": "DP00359"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00362",
+               "_parent": {
+                "$ref": "DP00360"
+               },
+               "model": {
+                "$ref": "DP00359"
+               }
+              }
+             ],
+             "left": 1025,
+             "top": 40,
+             "width": 160,
+             "height": 740,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00361"
+             },
+             "linePart": {
+              "$ref": "DP00362"
+             }
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00364",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00363"
+             },
+             "tail": {
+              "$ref": "DP00337"
+             },
+             "head": {
+              "$ref": "DP00342"
+             },
+             "points": "105:120;305:120"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00366",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00365"
+             },
+             "tail": {
+              "$ref": "DP00342"
+             },
+             "head": {
+              "$ref": "DP00347"
+             },
+             "points": "305:166;505:166"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00368",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00367"
+             },
+             "tail": {
+              "$ref": "DP00347"
+             },
+             "head": {
+              "$ref": "DP00352"
+             },
+             "points": "505:212;705:212"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00370",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00369"
+             },
+             "tail": {
+              "$ref": "DP00352"
+             },
+             "head": {
+              "$ref": "DP00352"
+             },
+             "points": "705:258;745:258;745:276;705:276"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00372",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00371"
+             },
+             "tail": {
+              "$ref": "DP00352"
+             },
+             "head": {
+              "$ref": "DP00362"
+             },
+             "points": "705:318;1105:318"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00374",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00373"
+             },
+             "tail": {
+              "$ref": "DP00352"
+             },
+             "head": {
+              "$ref": "DP00352"
+             },
+             "points": "705:364;745:364;745:382;705:382"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00376",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00375"
+             },
+             "tail": {
+              "$ref": "DP00352"
+             },
+             "head": {
+              "$ref": "DP00347"
+             },
+             "points": "705:424;505:424"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00378",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00377"
+             },
+             "tail": {
+              "$ref": "DP00347"
+             },
+             "head": {
+              "$ref": "DP00342"
+             },
+             "points": "505:470;305:470"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00380",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00379"
+             },
+             "tail": {
+              "$ref": "DP00342"
+             },
+             "head": {
+              "$ref": "DP00357"
+             },
+             "points": "305:516;905:516"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00382",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00381"
+             },
+             "tail": {
+              "$ref": "DP00357"
+             },
+             "head": {
+              "$ref": "DP00357"
+             },
+             "points": "905:562;945:562;945:580;905:580"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00384",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00383"
+             },
+             "tail": {
+              "$ref": "DP00357"
+             },
+             "head": {
+              "$ref": "DP00362"
+             },
+             "points": "905:622;1105:622"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00386",
+             "_parent": {
+              "$ref": "DP00331"
+             },
+             "model": {
+              "$ref": "DP00385"
+             },
+             "tail": {
+              "$ref": "DP00357"
+             },
+             "head": {
+              "$ref": "DP00342"
+             },
+             "points": "905:668;305:668"
+            }
+           ]
+          }
+         ],
+         "messages": [
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00363",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "email + password",
+           "source": {
+            "$ref": "DP00334"
+           },
+           "target": {
+            "$ref": "DP00339"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00365",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "POST /api/auth/login (JSON)",
+           "source": {
+            "$ref": "DP00339"
+           },
+           "target": {
+            "$ref": "DP00344"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00367",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "login(request, clientIp)",
+           "source": {
+            "$ref": "DP00344"
+           },
+           "target": {
+            "$ref": "DP00349"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00369",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "rate limit: 5 failures / 15 min",
+           "source": {
+            "$ref": "DP00349"
+           },
+           "target": {
+            "$ref": "DP00349"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00371",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "find user by email",
+           "source": {
+            "$ref": "DP00349"
+           },
+           "target": {
+            "$ref": "DP00359"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00373",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "BCrypt verify password",
+           "source": {
+            "$ref": "DP00349"
+           },
+           "target": {
+            "$ref": "DP00349"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00375",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "User",
+           "source": {
+            "$ref": "DP00349"
+           },
+           "target": {
+            "$ref": "DP00344"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00377",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "200 {user} + Set-Cookie dp_token (HttpOnly)",
+           "source": {
+            "$ref": "DP00344"
+           },
+           "target": {
+            "$ref": "DP00339"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00379",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "GET /api/auth/me (cookie)",
+           "source": {
+            "$ref": "DP00339"
+           },
+           "target": {
+            "$ref": "DP00354"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00381",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "verify JWT signature and expiry",
+           "source": {
+            "$ref": "DP00354"
+           },
+           "target": {
+            "$ref": "DP00354"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00383",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "load user (current role)",
+           "source": {
+            "$ref": "DP00354"
+           },
+           "target": {
+            "$ref": "DP00359"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00385",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "200 {id, fullName, role}",
+           "source": {
+            "$ref": "DP00354"
+           },
+           "target": {
+            "$ref": "DP00339"
+           },
+           "messageSort": "reply"
+          }
+         ],
+         "participants": [
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00334",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "",
+           "represent": {
+            "$ref": "DP00333"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00339",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "React client",
+           "represent": {
+            "$ref": "DP00338"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00344",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "AuthController",
+           "represent": {
+            "$ref": "DP00343"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00349",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "AuthService",
+           "represent": {
+            "$ref": "DP00348"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00354",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "JwtAuthFilter",
+           "represent": {
+            "$ref": "DP00353"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00359",
+           "_parent": {
+            "$ref": "DP00330"
+           },
+           "name": "MySQL",
+           "represent": {
+            "$ref": "DP00358"
+           },
+           "isMultiInstance": false
+          }
+         ],
+         "fragments": []
+        }
+       ],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00333",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "",
+         "type": {
+          "$ref": "DP00004"
+         }
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00338",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "React client"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00343",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "AuthController"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00348",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "AuthService"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00353",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "JwtAuthFilter"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00358",
+         "_parent": {
+          "$ref": "DP00329"
+         },
+         "name": "MySQL"
+        }
+       ]
+      },
+      {
+       "_type": "UMLCollaboration",
+       "_id": "DP00387",
+       "_parent": {
+        "$ref": "DP00259"
+       },
+       "name": "06 Sequence diagram - AI booking assistant",
+       "ownedElements": [
+        {
+         "_type": "UMLInteraction",
+         "_id": "DP00388",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "06 Sequence diagram - AI booking assistant",
+         "ownedElements": [
+          {
+           "_type": "UMLSequenceDiagram",
+           "_id": "DP00389",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "06 Sequence diagram - AI booking assistant",
+           "ownedViews": [
+            {
+             "_type": "UMLFrameView",
+             "_id": "DP00390",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00389"
+             },
+             "left": 5,
+             "top": 5,
+             "width": 1440,
+             "height": 830
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00393",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00392"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00394",
+               "_parent": {
+                "$ref": "DP00393"
+               },
+               "model": {
+                "$ref": "DP00392"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00395",
+               "_parent": {
+                "$ref": "DP00393"
+               },
+               "model": {
+                "$ref": "DP00392"
+               }
+              }
+             ],
+             "left": 25,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "icon",
+             "nameCompartment": {
+              "$ref": "DP00394"
+             },
+             "linePart": {
+              "$ref": "DP00395"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00398",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00397"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00399",
+               "_parent": {
+                "$ref": "DP00398"
+               },
+               "model": {
+                "$ref": "DP00397"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00400",
+               "_parent": {
+                "$ref": "DP00398"
+               },
+               "model": {
+                "$ref": "DP00397"
+               }
+              }
+             ],
+             "left": 225,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00399"
+             },
+             "linePart": {
+              "$ref": "DP00400"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00403",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00402"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00404",
+               "_parent": {
+                "$ref": "DP00403"
+               },
+               "model": {
+                "$ref": "DP00402"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00405",
+               "_parent": {
+                "$ref": "DP00403"
+               },
+               "model": {
+                "$ref": "DP00402"
+               }
+              }
+             ],
+             "left": 425,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00404"
+             },
+             "linePart": {
+              "$ref": "DP00405"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00408",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00407"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00409",
+               "_parent": {
+                "$ref": "DP00408"
+               },
+               "model": {
+                "$ref": "DP00407"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00410",
+               "_parent": {
+                "$ref": "DP00408"
+               },
+               "model": {
+                "$ref": "DP00407"
+               }
+              }
+             ],
+             "left": 625,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00409"
+             },
+             "linePart": {
+              "$ref": "DP00410"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00413",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00412"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00414",
+               "_parent": {
+                "$ref": "DP00413"
+               },
+               "model": {
+                "$ref": "DP00412"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00415",
+               "_parent": {
+                "$ref": "DP00413"
+               },
+               "model": {
+                "$ref": "DP00412"
+               }
+              }
+             ],
+             "left": 825,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00414"
+             },
+             "linePart": {
+              "$ref": "DP00415"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00418",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00417"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00419",
+               "_parent": {
+                "$ref": "DP00418"
+               },
+               "model": {
+                "$ref": "DP00417"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00420",
+               "_parent": {
+                "$ref": "DP00418"
+               },
+               "model": {
+                "$ref": "DP00417"
+               }
+              }
+             ],
+             "left": 1025,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00419"
+             },
+             "linePart": {
+              "$ref": "DP00420"
+             }
+            },
+            {
+             "_type": "UMLSeqLifelineView",
+             "_id": "DP00423",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00422"
+             },
+             "subViews": [
+              {
+               "_type": "UMLNameCompartmentView",
+               "_id": "DP00424",
+               "_parent": {
+                "$ref": "DP00423"
+               },
+               "model": {
+                "$ref": "DP00422"
+               }
+              },
+              {
+               "_type": "UMLLinePartView",
+               "_id": "DP00425",
+               "_parent": {
+                "$ref": "DP00423"
+               },
+               "model": {
+                "$ref": "DP00422"
+               }
+              }
+             ],
+             "left": 1225,
+             "top": 40,
+             "width": 160,
+             "height": 790,
+             "stereotypeDisplay": "label",
+             "nameCompartment": {
+              "$ref": "DP00424"
+             },
+             "linePart": {
+              "$ref": "DP00425"
+             }
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00427",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00426"
+             },
+             "tail": {
+              "$ref": "DP00395"
+             },
+             "head": {
+              "$ref": "DP00400"
+             },
+             "points": "105:120;305:120"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00429",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00428"
+             },
+             "tail": {
+              "$ref": "DP00400"
+             },
+             "head": {
+              "$ref": "DP00405"
+             },
+             "points": "305:166;505:166"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00431",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00430"
+             },
+             "tail": {
+              "$ref": "DP00405"
+             },
+             "head": {
+              "$ref": "DP00410"
+             },
+             "points": "505:212;705:212"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00433",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00432"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00410"
+             },
+             "points": "705:258;745:258;745:276;705:276"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00435",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00434"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00425"
+             },
+             "points": "705:318;1305:318"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00437",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00436"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00415"
+             },
+             "points": "705:364;905:364"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00439",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00438"
+             },
+             "tail": {
+              "$ref": "DP00415"
+             },
+             "head": {
+              "$ref": "DP00410"
+             },
+             "points": "905:410;705:410"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00441",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00440"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00410"
+             },
+             "points": "705:456;745:456;745:474;705:474"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00443",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00442"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00420"
+             },
+             "points": "705:516;1105:516"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00445",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00444"
+             },
+             "tail": {
+              "$ref": "DP00420"
+             },
+             "head": {
+              "$ref": "DP00425"
+             },
+             "points": "1105:562;1305:562"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00447",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00446"
+             },
+             "tail": {
+              "$ref": "DP00410"
+             },
+             "head": {
+              "$ref": "DP00400"
+             },
+             "points": "705:608;305:608"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00449",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00448"
+             },
+             "tail": {
+              "$ref": "DP00395"
+             },
+             "head": {
+              "$ref": "DP00400"
+             },
+             "points": "105:654;305:654"
+            },
+            {
+             "_type": "UMLSeqMessageView",
+             "_id": "DP00451",
+             "_parent": {
+              "$ref": "DP00389"
+             },
+             "model": {
+              "$ref": "DP00450"
+             },
+             "tail": {
+              "$ref": "DP00400"
+             },
+             "head": {
+              "$ref": "DP00420"
+             },
+             "points": "305:700;1105:700"
+            }
+           ]
+          }
+         ],
+         "messages": [
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00426",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "\"3andi wja3 fi sadri, ghodwa ba3d el dhohr\"",
+           "source": {
+            "$ref": "DP00392"
+           },
+           "target": {
+            "$ref": "DP00397"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00428",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "POST /api/assistant/booking",
+           "source": {
+            "$ref": "DP00397"
+           },
+           "target": {
+            "$ref": "DP00402"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00430",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "handle(patient, request)",
+           "source": {
+            "$ref": "DP00402"
+           },
+           "target": {
+            "$ref": "DP00407"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00432",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "rate limit (20 / 10 min)",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00407"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00434",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "specialties, cities, doctor names",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00422"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00436",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "chat(catalogue + conversation, json)",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00412"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00438",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "JSON intent {specialty, day, time}",
+           "source": {
+            "$ref": "DP00412"
+           },
+           "target": {
+            "$ref": "DP00407"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00440",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "validate every field",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00407"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00442",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "availableSlots(doctor, day)",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00417"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00444",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "weekly hours + active appointments",
+           "source": {
+            "$ref": "DP00417"
+           },
+           "target": {
+            "$ref": "DP00422"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00446",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "reply + up to 3 real proposals",
+           "source": {
+            "$ref": "DP00407"
+           },
+           "target": {
+            "$ref": "DP00397"
+           },
+           "messageSort": "reply"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00448",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "Book this",
+           "source": {
+            "$ref": "DP00392"
+           },
+           "target": {
+            "$ref": "DP00397"
+           },
+           "messageSort": "synchCall"
+          },
+          {
+           "_type": "UMLMessage",
+           "_id": "DP00450",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "POST /api/appointments (normal booking path)",
+           "source": {
+            "$ref": "DP00397"
+           },
+           "target": {
+            "$ref": "DP00417"
+           },
+           "messageSort": "synchCall"
+          }
+         ],
+         "participants": [
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00392",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "",
+           "represent": {
+            "$ref": "DP00391"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00397",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "React client",
+           "represent": {
+            "$ref": "DP00396"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00402",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "AssistantController",
+           "represent": {
+            "$ref": "DP00401"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00407",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "BookingAssistantService",
+           "represent": {
+            "$ref": "DP00406"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00412",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "ChatProvider (Gemini)",
+           "represent": {
+            "$ref": "DP00411"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00417",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "AppointmentService",
+           "represent": {
+            "$ref": "DP00416"
+           },
+           "isMultiInstance": false
+          },
+          {
+           "_type": "UMLLifeline",
+           "_id": "DP00422",
+           "_parent": {
+            "$ref": "DP00388"
+           },
+           "name": "MySQL",
+           "represent": {
+            "$ref": "DP00421"
+           },
+           "isMultiInstance": false
+          }
+         ],
+         "fragments": []
+        }
+       ],
+       "attributes": [
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00391",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "",
+         "type": {
+          "$ref": "DP00005"
+         }
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00396",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "React client"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00401",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "AssistantController"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00406",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "BookingAssistantService"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00411",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "ChatProvider (Gemini)"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00416",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "AppointmentService"
+        },
+        {
+         "_type": "UMLAttribute",
+         "_id": "DP00421",
+         "_parent": {
+          "$ref": "DP00387"
+         },
+         "name": "MySQL"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "_type": "UMLPackage",
+     "_id": "DP00481",
+     "_parent": {
+      "$ref": "DP00002"
+     },
+     "name": "Deployment",
+     "ownedElements": [
+      {
+       "_type": "UMLNode",
+       "_id": "DP00482",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "Client workstation: web browser",
+       "ownedElements": [
+        {
+         "_type": "UMLArtifact",
+         "_id": "DP00486",
+         "_parent": {
+          "$ref": "DP00482"
+         },
+         "name": "React SPA (Vite build)",
+         "ownedElements": []
+        }
+       ],
+       "stereotype": "tier 1"
+      },
+      {
+       "_type": "UMLNode",
+       "_id": "DP00483",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "Application server: Spring Boot 3.5 on embedded Tomcat",
+       "ownedElements": [
+        {
+         "_type": "UMLArtifact",
+         "_id": "DP00487",
+         "_parent": {
+          "$ref": "DP00483"
+         },
+         "name": "doctor-pointera-server.jar",
+         "ownedElements": []
+        }
+       ],
+       "stereotype": "tier 2"
+      },
+      {
+       "_type": "UMLNode",
+       "_id": "DP00484",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "Data server: MySQL 8",
+       "ownedElements": [
+        {
+         "_type": "UMLArtifact",
+         "_id": "DP00488",
+         "_parent": {
+          "$ref": "DP00484"
+         },
+         "name": "doctor_pointera schema",
+         "ownedElements": []
+        }
+       ],
+       "stereotype": "tier 3"
+      },
+      {
+       "_type": "UMLNode",
+       "_id": "DP00485",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "Google Gemini API",
+       "ownedElements": [],
+       "stereotype": "external service"
+      },
+      {
+       "_type": "UMLDeploymentDiagram",
+       "_id": "DP00489",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "08 Deployment diagram - 3-tier Client-Server",
+       "ownedViews": [
+        {
+         "_type": "UMLNodeView",
+         "_id": "DP00490",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00482"
+         },
+         "left": 40,
+         "top": 100,
+         "width": 300,
+         "height": 200
+        },
+        {
+         "_type": "UMLNodeView",
+         "_id": "DP00491",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00483"
+         },
+         "left": 480,
+         "top": 80,
+         "width": 420,
+         "height": 240
+        },
+        {
+         "_type": "UMLNodeView",
+         "_id": "DP00492",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00484"
+         },
+         "left": 1040,
+         "top": 100,
+         "width": 300,
+         "height": 200
+        },
+        {
+         "_type": "UMLNodeView",
+         "_id": "DP00493",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00485"
+         },
+         "left": 520,
+         "top": 470,
+         "width": 340,
+         "height": 140
+        },
+        {
+         "_type": "UMLArtifactView",
+         "_id": "DP00494",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00486"
+         },
+         "left": 80,
+         "top": 200,
+         "width": 220,
+         "height": 50
+        },
+        {
+         "_type": "UMLArtifactView",
+         "_id": "DP00495",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00487"
+         },
+         "left": 560,
+         "top": 200,
+         "width": 260,
+         "height": 50
+        },
+        {
+         "_type": "UMLArtifactView",
+         "_id": "DP00496",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00488"
+         },
+         "left": 1080,
+         "top": 200,
+         "width": 220,
+         "height": 50
+        },
+        {
+         "_type": "UMLCommunicationPathView",
+         "_id": "DP00500",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00497"
+         },
+         "tail": {
+          "$ref": "DP00490"
+         },
+         "head": {
+          "$ref": "DP00491"
+         },
+         "lineStyle": 1,
+         "points": "190:200;690:200"
+        },
+        {
+         "_type": "UMLCommunicationPathView",
+         "_id": "DP00504",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00501"
+         },
+         "tail": {
+          "$ref": "DP00491"
+         },
+         "head": {
+          "$ref": "DP00492"
+         },
+         "lineStyle": 1,
+         "points": "690:200;1190:200"
+        },
+        {
+         "_type": "UMLCommunicationPathView",
+         "_id": "DP00508",
+         "_parent": {
+          "$ref": "DP00489"
+         },
+         "model": {
+          "$ref": "DP00505"
+         },
+         "tail": {
+          "$ref": "DP00491"
+         },
+         "head": {
+          "$ref": "DP00493"
+         },
+         "lineStyle": 1,
+         "points": "690:200;690:540"
+        }
+       ]
+      },
+      {
+       "_type": "UMLCommunicationPath",
+       "_id": "DP00497",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "HTTPS: REST / JSON",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00498",
+        "_parent": {
+         "$ref": "DP00497"
+        },
+        "reference": {
+         "$ref": "DP00482"
+        }
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00499",
+        "_parent": {
+         "$ref": "DP00497"
+        },
+        "reference": {
+         "$ref": "DP00483"
+        }
+       }
+      },
+      {
+       "_type": "UMLCommunicationPath",
+       "_id": "DP00501",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "JDBC (MySQL Connector/J)",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00502",
+        "_parent": {
+         "$ref": "DP00501"
+        },
+        "reference": {
+         "$ref": "DP00483"
+        }
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00503",
+        "_parent": {
+         "$ref": "DP00501"
+        },
+        "reference": {
+         "$ref": "DP00484"
+        }
+       }
+      },
+      {
+       "_type": "UMLCommunicationPath",
+       "_id": "DP00505",
+       "_parent": {
+        "$ref": "DP00481"
+       },
+       "name": "HTTPS: OpenAI-compatible REST",
+       "end1": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00506",
+        "_parent": {
+         "$ref": "DP00505"
+        },
+        "reference": {
+         "$ref": "DP00483"
+        }
+       },
+       "end2": {
+        "_type": "UMLAssociationEnd",
+        "_id": "DP00507",
+        "_parent": {
+         "$ref": "DP00505"
+        },
+        "reference": {
+         "$ref": "DP00485"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

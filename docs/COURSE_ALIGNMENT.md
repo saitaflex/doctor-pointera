@@ -23,7 +23,7 @@ architectural model (MVC, MVVM, Client/Server, Web Services, WSO2, AOP, WComp, E
 | Guide step | What was done | Where |
 |---|---|---|
 | 1. Model selection and requirements | **Client/Server, 3-tier**. Requirements per actor (visitor, patient, doctor) and non-functional requirements (security, integrity of shared data, privacy). | §3 below, [`ARCHITECTURE.md`](ARCHITECTURE.md) §3 |
-| 2. Architecture design: UML diagrams | Deployment/component, server layers, use case, class, state machine, 3 sequence diagrams, AI pipeline. Client and server roles identified. | [`ARCHITECTURE.md`](ARCHITECTURE.md) §1 to §8 |
+| 2. Architecture design: UML diagrams | Deployment/component, server layers, use case, class, state machine, 3 sequence diagrams, AI pipeline. Client and server roles identified. | StarUML model [`uml/DoctorPointera.mdj`](uml/DoctorPointera.mdj) (8 diagrams, PNG exports in [`uml/`](uml/)); [`ARCHITECTURE.md`](ARCHITECTURE.md) §1 to §8 |
 | 3. Choice of technologies and tools | React + Vite (client), Spring Boot 3.5 / Java 17 on embedded Tomcat (server), MySQL 8 via JDBC/JPA (data), REST/JSON, Maven, npm, Docker, Git, Vercel. | [`README.md`](../README.md) |
 | 4. Project development | Code organised in the 3 tiers; server split into controller / service / repository / model layers; 33 automated tests; deployed online. | `client/`, `server/`, https://doctor-pointera.vercel.app |
 | 5. Presentation | Objectives, architecture diagrams, technologies, demonstration (live + screenshots). | Canva presentation |

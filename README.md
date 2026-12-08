@@ -17,6 +17,7 @@ Mini-project for *Intégration des SI* (3 BIS, 2025-2026). **Architectural model
 React client, a layered Spring Boot REST server and a MySQL data server.
 
 - Architecture, UML diagrams, REST API: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+- UML model (StarUML): [`docs/uml/DoctorPointera.mdj`](docs/uml/DoctorPointera.mdj): use case, 2 class, 3 sequence, state machine and deployment diagrams
 - Security review and every fix applied: [`docs/SECURITY.md`](docs/SECURITY.md)
 - How the project follows the course and the mini-project guide: [`docs/COURSE_ALIGNMENT.md`](docs/COURSE_ALIGNMENT.md)
 
