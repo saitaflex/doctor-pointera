@@ -13,11 +13,12 @@ visits.
 Tunisian Derja ("weldi s5oun, fi Sousse, lundi sbe7"). The assistant picks the right specialty, finds real free
 slots and pre-fills the booking; the patient confirms with one click.
 
-Mini-project for *Intégration des SI* (3 BIS, 2025-2026). **Architectural model: Client/Server**, with a
-React client and a layered Spring Boot REST server.
+Mini-project for *Intégration des SI* (3 BIS, 2025-2026). **Architectural model: Client/Server (3-tier)**: a
+React client, a layered Spring Boot REST server and a MySQL data server.
 
 - Architecture, UML diagrams, REST API: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - Security review and every fix applied: [`docs/SECURITY.md`](docs/SECURITY.md)
+- How the project follows the course and the mini-project guide: [`docs/COURSE_ALIGNMENT.md`](docs/COURSE_ALIGNMENT.md)
 
 ## Technologies
 

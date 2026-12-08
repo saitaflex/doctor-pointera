@@ -1,6 +1,7 @@
 # Doctor Pointera: architecture
 
-**Model chosen: Client/Server**, with a layered (MVC-style) server.
+**Model chosen: Client/Server, 3-tier** (client workstation, application server, data server), with a layered (MVC-style) server.
+The link with the course concepts (middleware, connector, adapter, REST, assessment criteria) is in [`COURSE_ALIGNMENT.md`](COURSE_ALIGNMENT.md).
 The **client** is a React single-page application running in the browser. The **server** is a
 Spring Boot REST API that owns all business rules and the database. The two communicate only through
 HTTP + JSON. The client never touches the database, and every rule (who can book, which slots are free,
