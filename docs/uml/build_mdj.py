@@ -71,56 +71,56 @@ root = {"_type": "UMLModel", "_id": nid(), "_parent": ref(project), "name": "Doc
         "ownedElements": []}
 project["ownedElements"].append(root)
 
-# ---------------------------------------------------------------- 1. Use cases
+# ---------------------------------------------------------------- 1. Use cases (course rules: uml-conception)
 ucp = container("UMLPackage", root, "Use Case Model")
 visitor = container("UMLActor", ucp, "Visitor")
+user_a = container("UMLActor", ucp, "User")
 patient = container("UMLActor", ucp, "Patient")
 doctor = container("UMLActor", ucp, "Doctor")
-gemini = container("UMLActor", ucp, "Gemini API", stereotype="system")
+gemini = container("UMLPackage", ucp, "Gemini API", stereotype="actor")   # secondary actor: «actor» package
 subject = container("UMLUseCaseSubject", ucp, "Doctor Pointera")
 
-UC = {}
-for key, name in [
-    ("search", "Search doctors by specialty / city"),
-    ("auth", "Register / log in / log out"),
-    ("slots", "View a doctor's free slots"),
-    ("book", "Book an appointment"),
-    ("nl", "Book by describing the need in natural language"),
-    ("mine", "View my appointments"),
-    ("cancel", "Cancel my appointment"),
-    ("notes", "Read the doctor's visit notes"),
-    ("profile", "Set up profile"),
-    ("hours", "Define weekly hours"),
-    ("schedule", "View daily schedule"),
-    ("confirm", "Confirm / decline a request"),
-    ("done", "Mark visit done + write notes"),
-]:
-    UC[key] = container("UMLUseCase", ucp, name)
+UCX, UCW = 400, 250
+UC_SPEC = [  # key, name, top
+    ("search", "Search doctors", 50),
+    ("account", "Create an account", 118),
+    ("slots", "View a doctor's free slots", 186),
+    ("login", "Log in", 290),
+    ("logout", "Log out", 358),
+    ("book", "Book an appointment", 470),
+    ("nl", "Book with the AI assistant", 560),
+    ("mine", "View my appointments", 650),
+    ("cancel", "Cancel an appointment", 740),
+    ("notes", "Read visit notes", 830),
+    ("profile", "Set up my profile", 950),
+    ("hours", "Define weekly hours", 1040),
+    ("schedule", "View daily schedule", 1130),
+    ("confirm", "Confirm a request", 1220),
+    ("decline", "Decline a request", 1310),
+    ("done", "Mark a visit done", 1400),
+    ("write", "Write visit notes", 1490),
+]
+UC = {k: container("UMLUseCase", ucp, n) for k, n, _ in UC_SPEC}
 
 NOCOMP = {"suppressAttributes": True, "suppressOperations": True}
 dUC = diagram("UMLUseCaseDiagram", ucp, "01 Use case diagram")
-vSubject = node("UMLUseCaseSubjectView", dUC, subject, 200, 20, 860, 880)
+node("UMLUseCaseSubjectView", dUC, subject, 300, 10, 440, 1560)
 VA = {
-    "visitor": node("UMLActorView", dUC, visitor, 60, 90, 60, 90, **NOCOMP),
-    "patient": node("UMLActorView", dUC, patient, 60, 480, 60, 90, **NOCOMP),
-    "doctor": node("UMLActorView", dUC, doctor, 1130, 190, 60, 90, **NOCOMP),
-    "gemini": node("UMLActorView", dUC, gemini, 1130, 420, 80, 90, **NOCOMP),
+    "visitor": node("UMLActorView", dUC, visitor, 60, 100, 60, 90, **NOCOMP),
+    "user": node("UMLActorView", dUC, user_a, 60, 290, 60, 90, **NOCOMP),
+    "patient": node("UMLActorView", dUC, patient, 170, 630, 60, 90, **NOCOMP),
+    "doctor": node("UMLActorView", dUC, doctor, 60, 1175, 60, 90, **NOCOMP),
 }
-pos = {
-    "search": (240, 50, 280), "auth": (240, 130, 280), "slots": (240, 210, 280),
-    "book": (240, 300, 280), "nl": (240, 420, 340),
-    "mine": (240, 560, 280), "cancel": (240, 640, 280), "notes": (240, 720, 280),
-    "profile": (700, 60, 320), "hours": (700, 145, 320), "schedule": (700, 230, 320),
-    "confirm": (700, 315, 320), "done": (700, 400, 320),
-}
-VU = {k: node("UMLUseCaseView", dUC, UC[k], x, y, w, 55, suppressAttributes=True, suppressOperations=True)
-      for k, (x, y, w) in pos.items()}
+vGem = node("UMLPackageView", dUC, gemini, 820, 555, 170, 60)
+VU = {k: node("UMLUseCaseView", dUC, UC[k], UCX, t, UCW, 50, **NOCOMP) for k, _, t in UC_SPEC}
 
 
-def assoc(owner, a, b, d=None, va=None, vb=None, name=None, m1=None, m2=None, nav2=None):
+def assoc(owner, a, b, d=None, va=None, vb=None, name=None, m1=None, m2=None, nav2=None, stereotype=None):
     kw = {}
     if name:
         kw["name"] = name
+    if stereotype:
+        kw["stereotype"] = stereotype
     asc = el("UMLAssociation", owner, **kw)
     e1 = {"_type": "UMLAssociationEnd", "_id": nid(), "_parent": ref(asc), "reference": ref(a)}
     e2 = {"_type": "UMLAssociationEnd", "_id": nid(), "_parent": ref(asc), "reference": ref(b)}
@@ -137,19 +137,31 @@ def assoc(owner, a, b, d=None, va=None, vb=None, name=None, m1=None, m2=None, na
     return asc
 
 
-for actor, keys in [("visitor", ["search", "auth", "slots"]),
+ACT = {"visitor": visitor, "user": user_a, "patient": patient, "doctor": doctor}
+for actor, keys in [("visitor", ["search", "account", "slots"]),
+                    ("user", ["login", "logout"]),
                     ("patient", ["book", "nl", "mine", "cancel", "notes"]),
-                    ("doctor", ["profile", "hours", "schedule", "confirm", "done"]),
-                    ("gemini", ["nl"])]:
-    a = {"visitor": visitor, "patient": patient, "doctor": doctor, "gemini": gemini}[actor]
+                    ("doctor", ["profile", "hours", "schedule", "confirm", "decline", "done"])]:
     for k in keys:
-        assoc(a, a, UC[k], dUC, VA[actor], VU[k])
+        assoc(ACT[actor], ACT[actor], UC[k], dUC, VA[actor], VU[k])
+        av, uv = VA[actor], VU[k]
+        dUC["ownedViews"][-1]["points"] = (f"{av['left'] + av['width']}:{av['top'] + 40};"
+                                           f"{uv['left']}:{uv['top'] + uv['height'] // 2}")
+# secondary actor: association from the use case to the «actor» package, labelled «Secondary»
+assoc(UC["nl"], UC["nl"], gemini, dUC, VU["nl"], vGem, stereotype="Secondary")
 
-gen = el("UMLGeneralization", patient, source=ref(patient), target=ref(visitor))
-edge("UMLGeneralizationView", dUC, gen, VA["patient"], VA["visitor"])
-for src, dst in [("book", "slots"), ("nl", "book")]:
-    inc = el("UMLInclude", UC[src], source=ref(UC[src]), target=ref(UC[dst]))
-    edge("UMLIncludeView", dUC, inc, VU[src], VU[dst])
+for child, parent in [("user", "visitor"), ("patient", "user"), ("doctor", "user")]:
+    g = el("UMLGeneralization", ACT[child], source=ref(ACT[child]), target=ref(ACT[parent]))
+    edge("UMLGeneralizationView", dUC, g, VA[child], VA[parent])
+
+R = UCX + UCW  # right edge of the use case column
+inc = el("UMLInclude", UC["book"], source=ref(UC["book"]), target=ref(UC["slots"]))
+edge("UMLIncludeView", dUC, inc, VU["book"], VU["slots"], lineStyle=0,
+     points=f"{R - 20}:{495};{R + 20}:495;{R + 20}:211;{R - 20}:211")
+inc2 = el("UMLInclude", UC["nl"], source=ref(UC["nl"]), target=ref(UC["book"]))
+edge("UMLIncludeView", dUC, inc2, VU["nl"], VU["book"])
+ext = el("UMLExtend", UC["write"], source=ref(UC["write"]), target=ref(UC["done"]))
+edge("UMLExtendView", dUC, ext, VU["write"], VU["done"])
 
 # ---------------------------------------------------------------- 2. Domain model
 dm = container("UMLPackage", root, "Domain Model")
@@ -222,8 +234,8 @@ assoc(dm, user, profile, dCD, vUser, vProfile, "has", "1", "0..1")
 assoc(dm, profile, avail, dCD, vProfile, vAvail, "works during", "1", "*")
 assoc(dm, user, appt, dCD, vUser, vAppt, "books (as patient)", "1", "*")
 assoc(dm, profile, appt, dCD, vProfile, vAppt, "receives", "1", "*")
-assoc(dm, user, role, dCD, vUser, vRole, None, None, "1", "navigable")
-assoc(dm, appt, status, dCD, vAppt, vStatus, None, None, "1", "navigable")
+assoc(dm, user, role, dCD, vUser, vRole, None, "0..*", "1", "navigable")
+assoc(dm, appt, status, dCD, vAppt, vStatus, None, "0..*", "1", "navigable")
 
 # ---------------------------------------------------------------- 3. Integration classes
 ip = container("UMLPackage", root, "Server integration")
@@ -372,7 +384,7 @@ sequence("04 Sequence diagram - Book an appointment",
          alt={"start": 10, "split": 12, "guards": ["slot free", "slot taken meanwhile"]})
 
 sequence("05 Sequence diagram - Log in",
-         [("User", visitor), ("React client", None), ("AuthController", None), ("AuthService", None),
+         [("User", user_a), ("React client", None), ("AuthController", None), ("AuthService", None),
           ("JwtAuthFilter", None), ("MySQL", None)],
          [("User", "React client", "email + password", "synchCall"),
           ("React client", "AuthController", "POST /api/auth/login (JSON)", "synchCall"),
@@ -389,8 +401,8 @@ sequence("05 Sequence diagram - Log in",
 
 sequence("06 Sequence diagram - AI booking assistant",
          [("Patient", patient), ("React client", None), ("AssistantController", None),
-          ("BookingAssistantService", None), ("ChatProvider (Gemini)", None), ("AppointmentService", None),
-          ("MySQL", None)],
+          ("BookingAssistantService", None), ("AppointmentService", None), ("MySQL", None),
+          ("ChatProvider (Gemini)", None)],
          [("Patient", "React client", "\"3andi wja3 fi sadri, ghodwa ba3d el dhohr\"", "synchCall"),
           ("React client", "AssistantController", "POST /api/assistant/booking", "synchCall"),
           ("AssistantController", "BookingAssistantService", "handle(patient, request)", "synchCall"),
